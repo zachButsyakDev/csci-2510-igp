@@ -3,5 +3,6 @@ class Settings {
     // NOTE: any layer a GameObject uses must be listed here or that object is never drawn.
     static layers = ["background", "default", "units", "UI"]
     //optional for letterboxing, ill put it in my rts why not
-
+    static aspectRatio
+    static cameraWidthInWorldSpace
 }

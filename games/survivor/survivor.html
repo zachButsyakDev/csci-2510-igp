@@ -1,0 +1,58 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>Survivor</title>
+
+    <style>
+        * {
+            margin: 0;
+            overflow: hidden;
+        }
+    </style>
+</head>
+
+<body>
+    <canvas id="canv"></canvas>
+
+    <script src="../../engine/Vector2.js"></script>
+    <script src="../../engine/Input.js"></script>
+    <script src="../../engine/Engine.js"></script>
+    <script src="../../engine/Component.js"></script>
+    <script src="../../engine/GameObject.js"></script>
+    <script src="../../engine/Scene.js"></script>
+    <script src="../../engine/SceneManager.js"></script>
+    <script src="../../engine/Collisions.js"></script>
+    <script src="../../engine/Time.js"></script>
+
+    <script src="../../engine/components/Transform.js"></script>
+    <script src="../../engine/components/Polygon.js"></script>
+    <script src="../../engine/components/TextLabel.js"></script>
+    <script src="../../engine/components/Camera.js"></script>
+    <script src="../../engine/components/Collider.js"></script>
+    <script src="../../engine/components/RigidBody.js"></script>
+
+    <script src="./Assets.js"></script>
+    <script src="./Globals.js"></script>
+    <script src="./Settings.js"></script>
+
+    <script src="./components/PlayerController.js"></script>
+    <script src="./components/EnemyController.js"></script>
+    <script src="./components/EnemySpawner.js"></script>
+    <script src="./components/HUDController.js"></script>
+
+    <script src="./gameObjects/PlayerGameObject.js"></script>
+    <script src="./gameObjects/EnemyGameObject.js"></script>
+    <script src="./gameObjects/ProjectileGameObject.js"></script>
+    <script src="./gameObjects/SpawnerGameObject.js"></script>
+    <script src="./gameObjects/HUDGameObject.js"></script>
+    <script src="./gameObjects/RefSquare.js"></script>
+
+    <script src="./scenes/TestScene.js"></script>
+
+    <script>
+        Engine.start(TestScene, Settings)
+    </script>
+</body>
+
+</html>
