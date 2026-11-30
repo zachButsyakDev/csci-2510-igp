@@ -1,6 +1,6 @@
 class PlayerController extends Component {
     speed = 150
-
+    weapons = []
     update() {
         if (Globals.dead) return
 
